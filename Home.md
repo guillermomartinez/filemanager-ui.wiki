@@ -1,2 +1,2 @@
 # Welcome to the filemanager-ui wiki!
-## Instalation
+## [Installation](https://github.com/guillermomartinez/filemanager-ui/wiki/Installation)
