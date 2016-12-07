@@ -1,4 +1,4 @@
-
+## Installation of Filemanager UI
 
 ```
 cd /var/ww/html
@@ -44,7 +44,7 @@ Content of the index.html
 </body>
 </html>
 ```
-Instalar Filemanager for PHP
+## Installation of Filemanager for PHP
 ```
 composer require guillermomartinez/filemanager-php:0.1.*
 ```
