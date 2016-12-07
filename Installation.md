@@ -46,6 +46,7 @@ Content of the index.html
 ```
 ## Installation of Filemanager for PHP
 ```
+cd /var/www/html/filemanager
 composer require guillermomartinez/filemanager-php:0.1.*
 ```
 Create file conector.php
