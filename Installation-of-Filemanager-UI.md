@@ -44,3 +44,37 @@ Content of the index.html
 </body>
 </html>
 ```
+Instalar Filemanager for PHP
+```
+composer require guillermomartinez/filemanager-php:0.1.*
+```
+Create file conector.php
+```
+touch conector.php
+```
+Content of the conector.php
+```
+<?php
+include("vendor/autoload.php");
+use GuillermoMartinez\Filemanager\Filemanager;
+
+// Add your own authentication method
+//if(!isset($_SESSION['username']) || $_SESSION['username']!="")
+//  exit();
+$extra = array(
+    // path after of root folder
+    // if /var/www/public_html is your document root web server
+    // then source= usefiles o filemanager/usefiles
+    "source" => "filemanager/userfiles",
+    // url domain
+    // so that the files and show well http://php-filemanager.rhcloud.com/userfiles/imagen.jpg
+    // o http://php-filemanager.rhcloud.com/filemanager/userfiles/imagen.jpg
+    "url" => "http://localhost/"
+    );
+if(isset($_POST['typeFile']) && $_POST['typeFile']=='images'){
+    $extra['type_file'] = 'images';
+}
+$f = new Filemanager($extra);
+$f->run();
+?>
+```
