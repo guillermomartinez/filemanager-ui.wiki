@@ -2,7 +2,7 @@
 
 ```
 cd /var/www/html
-mkdir filemanager
+mkdir -p filemanager/userfiles
 cd filemanager
 wget https://github.com/guillermomartinez/filemanager-ui/archive/master.zip
 unzip master.zip
