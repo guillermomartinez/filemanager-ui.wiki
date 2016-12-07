@@ -1,7 +1,7 @@
 ## Installation of Filemanager UI
 
 ```
-cd /var/ww/html
+cd /var/www/html
 mkdir filemanager
 cd filemanager
 wget https://github.com/guillermomartinez/filemanager-ui/archive/master.zip
@@ -78,3 +78,7 @@ $f = new Filemanager($extra);
 $f->run();
 ?>
 ```
+
+### We enter to
+
+http://localhost/filemanager/
