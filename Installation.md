@@ -54,6 +54,7 @@ Create file conector.php
 touch conector.php
 ```
 Content of the conector.php
+:exclamation: **Please add your method of authentication.**
 ```
 <?php
 include("vendor/autoload.php");
